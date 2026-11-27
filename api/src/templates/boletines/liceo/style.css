@@ -41,8 +41,8 @@ body {
 }
 
 .logo-colegio {
-    width: 68px;
-    height: 68px;
+    width: 78px;
+    height: 78px;
     object-fit: contain;
     flex-shrink: 0;
 }
@@ -94,7 +94,7 @@ body {
 
 /* Secciones generales */
 .section-container {
-    margin-bottom: 9px;
+    margin-bottom: 10px;
 }
 
 .section-title {
@@ -121,7 +121,7 @@ body {
 }
 
 .info-table td {
-    padding: 4.5px 7px;
+    padding: 5.5px 7px;
     border: 1px solid #EEDEA8;
     line-height: 1.2;
 }
@@ -138,7 +138,7 @@ body {
 }
 
 .desempeno-table {
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     table-layout: fixed;
 }
 
@@ -146,14 +146,14 @@ body {
     background-color: #52060D;
     color: #ffffff;
     padding: 5px 2px;
-    font-size: 0.66rem;
+    font-size: 0.67rem;
     text-transform: uppercase;
     border: 1px solid #380308;
     line-height: 1.15;
 }
 
 .desempeno-table td {
-    padding: 6px 3px;
+    padding: 8.5px 3px;
     border: 1px solid #e5e7eb;
     line-height: 1.22;
     vertical-align: middle;
@@ -172,34 +172,34 @@ body {
 
 .col-materia {
     width: 110px;
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     padding-left: 4px !important;
 }
 
 .col-periodo {
     width: 24px;
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     text-align: center;
 }
 
 .col-def {
     width: 32px;
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     text-align: center;
 }
 
 .col-des {
     width: 28px;
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     text-align: center;
 }
 
 .col-logros {
     width: auto;
-    font-size: 0.67rem !important;
-    line-height: 1.24 !important;
+    font-size: 0.68rem !important;
+    line-height: 1.25 !important;
     text-align: justify;
-    padding: 3px 5px !important;
+    padding: 3.5px 5px !important;
     color: #374151;
 }
 
@@ -241,7 +241,7 @@ body {
 .bottom-grid {
     display: flex;
     gap: 8px;
-    margin-bottom: 24px;
+    margin-bottom: 30px;
 }
 
 .bottom-box {
@@ -253,7 +253,7 @@ body {
 }
 
 .box-title {
-    font-size: 0.72rem;
+    font-size: 0.73rem;
     color: #7A0C16;
     border-bottom: 1px solid #C29227;
     padding-bottom: 2.5px;
@@ -262,7 +262,7 @@ body {
 }
 
 .mini-table {
-    font-size: 0.70rem;
+    font-size: 0.71rem;
 }
 
 .mini-table td {
@@ -276,16 +276,16 @@ body {
 }
 
 .observaciones-texto {
-    font-size: 0.70rem;
+    font-size: 0.71rem;
     line-height: 1.30;
     color: #374151;
     text-align: justify;
-    min-height: 95px;
+    min-height: 125px;
 }
 
 .escala-lista {
     list-style: none;
-    font-size: 0.70rem;
+    font-size: 0.71rem;
 }
 
 .escala-lista li {
@@ -298,8 +298,8 @@ body {
 .firmas-container {
     display: flex;
     justify-content: space-around;
-    margin-top: 42px;
-    margin-bottom: 10px;
+    margin-top: 65px;
+    margin-bottom: 12px;
 }
 
 .firma-box {
