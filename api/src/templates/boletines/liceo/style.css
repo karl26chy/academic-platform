@@ -36,13 +36,13 @@ body {
     padding-bottom: 9px;
     padding-left: 15px;
     padding-right: 15px;
-    margin-bottom: 10px;
+    margin-bottom: 9px;
     background-color: #FCFAEF;
 }
 
 .logo-colegio {
-    width: 66px;
-    height: 66px;
+    width: 68px;
+    height: 68px;
     object-fit: contain;
     flex-shrink: 0;
 }
@@ -57,27 +57,27 @@ body {
 
 .nombre-colegio {
     color: #7A0C16;
-    font-size: 1.45rem;
+    font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: 0.5px;
-    margin-left: -45px;
+    margin-left: -50px;
     line-height: 1.15;
 }
 
 .lema {
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     font-weight: bold;
     color: #4b5563;
     margin-top: 2px;
-    margin-left: -45px;
+    margin-left: -50px;
 }
 
 .titulo-informe {
-    font-size: 1.0rem;
+    font-size: 1.05rem;
     color: #111827;
-    margin-top: 5px;
+    margin-top: 4px;
     font-weight: 700;
-    margin-left: -45px;
+    margin-left: -50px;
     letter-spacing: 0.5px;
 }
 
@@ -98,7 +98,7 @@ body {
 }
 
 .section-title {
-    font-size: 0.74rem;
+    font-size: 0.76rem;
     background-color: #FDFBF7;
     color: #7A0C16;
     padding: 3.5px 7px;
@@ -117,11 +117,11 @@ body {
 }
 
 .info-table {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
 }
 
 .info-table td {
-    padding: 4px 7px;
+    padding: 4.5px 7px;
     border: 1px solid #EEDEA8;
     line-height: 1.2;
 }
@@ -138,7 +138,7 @@ body {
 }
 
 .desempeno-table {
-    font-size: 0.72rem;
+    font-size: 0.73rem;
     table-layout: fixed;
 }
 
@@ -146,16 +146,16 @@ body {
     background-color: #52060D;
     color: #ffffff;
     padding: 5px 2px;
-    font-size: 0.65rem;
+    font-size: 0.66rem;
     text-transform: uppercase;
     border: 1px solid #380308;
     line-height: 1.15;
 }
 
 .desempeno-table td {
-    padding: 5.5px 3px;
+    padding: 6px 3px;
     border: 1px solid #e5e7eb;
-    line-height: 1.2;
+    line-height: 1.22;
     vertical-align: middle;
 }
 
@@ -166,19 +166,19 @@ body {
 /* Columnas fijadas para aprovechar al máximo el ancho de la hoja */
 .col-num {
     width: 18px;
-    font-size: 0.67rem;
+    font-size: 0.68rem;
     text-align: center;
 }
 
 .col-materia {
     width: 110px;
-    font-size: 0.72rem;
+    font-size: 0.73rem;
     padding-left: 4px !important;
 }
 
 .col-periodo {
     width: 24px;
-    font-size: 0.72rem;
+    font-size: 0.73rem;
     text-align: center;
 }
 
@@ -196,8 +196,8 @@ body {
 
 .col-logros {
     width: auto;
-    font-size: 0.66rem !important;
-    line-height: 1.22 !important;
+    font-size: 0.67rem !important;
+    line-height: 1.24 !important;
     text-align: justify;
     padding: 3px 5px !important;
     color: #374151;
@@ -222,7 +222,7 @@ body {
     display: inline-block;
     padding: 2px 4px;
     border-radius: 3px;
-    font-size: 0.64rem;
+    font-size: 0.65rem;
     font-weight: bold;
     line-height: 1.1;
 }
@@ -241,7 +241,7 @@ body {
 .bottom-grid {
     display: flex;
     gap: 8px;
-    margin-bottom: 22px;
+    margin-bottom: 24px;
 }
 
 .bottom-box {
@@ -253,7 +253,7 @@ body {
 }
 
 .box-title {
-    font-size: 0.70rem;
+    font-size: 0.72rem;
     color: #7A0C16;
     border-bottom: 1px solid #C29227;
     padding-bottom: 2.5px;
@@ -262,7 +262,7 @@ body {
 }
 
 .mini-table {
-    font-size: 0.68rem;
+    font-size: 0.70rem;
 }
 
 .mini-table td {
@@ -276,16 +276,16 @@ body {
 }
 
 .observaciones-texto {
-    font-size: 0.68rem;
-    line-height: 1.28;
+    font-size: 0.70rem;
+    line-height: 1.30;
     color: #374151;
     text-align: justify;
-    min-height: 90px;
+    min-height: 95px;
 }
 
 .escala-lista {
     list-style: none;
-    font-size: 0.68rem;
+    font-size: 0.70rem;
 }
 
 .escala-lista li {
@@ -298,13 +298,13 @@ body {
 .firmas-container {
     display: flex;
     justify-content: space-around;
-    margin-top: 36px;
+    margin-top: 42px;
     margin-bottom: 10px;
 }
 
 .firma-box {
     text-align: center;
-    width: 200px;
+    width: 210px;
 }
 
 .linea-firma {
@@ -313,13 +313,13 @@ body {
 }
 
 .cargo {
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     font-weight: bold;
     color: #7A0C16;
 }
 
 .nombre {
-    font-size: 0.64rem;
+    font-size: 0.66rem;
     color: #6b7280;
 }
 
@@ -330,7 +330,7 @@ body {
     text-align: center;
     border-top: 1px solid #EEDEA8;
     padding-top: 5px;
-    font-size: 0.65rem;
+    font-size: 0.66rem;
     color: #9ca3af;
 }
 
@@ -338,7 +338,7 @@ body {
 @media print {
     @page {
         size: 216mm 330mm;        /* Tamaño oficio (Colombia), vertical */
-        margin: 5mm 8mm 5mm 8mm;  /* Margen seguro optimizado */
+        margin: 4mm 8mm 4mm 8mm;  /* Margen seguro optimizado */
     }
 
     body {
