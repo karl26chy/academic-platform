@@ -9,18 +9,18 @@
 body {
     background-color: #f3f4f6;
     color: #1f2937;
-    padding: 20px;
+    padding: 10px;
     display: flex;
     justify-content: center;
 }
 
-/* Tarjeta principal estilo hoja de papel A4 */
+/* Tarjeta principal estilo hoja de papel */
 .boletin-card {
     background-color: #ffffff;
     width: 100%;
     max-width: 900px;
-    padding: 30px;
-    border-radius: 8px;
+    padding: 18px 20px;
+    border-radius: 6px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     border: 1px solid #e5e7eb;
 }
@@ -30,19 +30,19 @@ body {
     display: flex;
     align-items: center;
     text-align: center;
-    border-top: 4px solid #C29227;
+    border-top: 3.5px solid #C29227;
     border-bottom: 2px solid #C29227;
-    padding-top: 10px;
-    padding-bottom: 12px;
-    padding-left: 20px;  /* Controla el espacio inicial a la izquierda */
-    padding-right: 20px; /* Controla el espacio final a la derecha */
-    margin-bottom: 18px;
+    padding-top: 8px;
+    padding-bottom: 9px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-bottom: 10px;
     background-color: #FCFAEF;
 }
 
 .logo-colegio {
-    width: 80px;
-    height: 80px;
+    width: 66px;
+    height: 66px;
     object-fit: contain;
     flex-shrink: 0;
 }
@@ -57,95 +57,155 @@ body {
 
 .nombre-colegio {
     color: #7A0C16;
-    font-size: 1.6rem;
+    font-size: 1.45rem;
     font-weight: 800;
     letter-spacing: 0.5px;
-    margin-left: -60px;
+    margin-left: -45px;
+    line-height: 1.15;
 }
 
 .lema {
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: bold;
     color: #4b5563;
     margin-top: 2px;
-    margin-left: -60px;
+    margin-left: -45px;
 }
 
 .titulo-informe {
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: #111827;
-    margin-top: 10px;
+    margin-top: 5px;
     font-weight: 700;
-    margin-left: -60px;
+    margin-left: -45px;
+    letter-spacing: 0.5px;
 }
 
 .periodo-tag {
     display: inline-block;
     background-color: #C29227;
     color: #ffffff;
-    font-size: 0.75rem;
+    font-size: 0.68rem;
     font-weight: bold;
-    padding: 3px 12px;
-    border-radius: 12px;
-    margin-top: 6px;
+    padding: 2px 10px;
+    border-radius: 10px;
+    margin-top: 4px;
 }
 
 /* Secciones generales */
 .section-container {
-    margin-bottom: 18px;
+    margin-bottom: 9px;
 }
 
 .section-title {
-    font-size: 0.8rem;
+    font-size: 0.74rem;
     background-color: #FDFBF7;
     color: #7A0C16;
-    padding: 5px 8px;
-    border-left: 4px solid #C29227;
+    padding: 3.5px 7px;
+    border-left: 3.5px solid #C29227;
     border-bottom: 1px solid #EEDEA8;
     font-weight: bold;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     text-transform: uppercase;
+    letter-spacing: 0.3px;
 }
 
 /* Tablas */
 .info-table, .desempeno-table, .mini-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.78rem;
+}
+
+.info-table {
+    font-size: 0.74rem;
 }
 
 .info-table td {
-    padding: 6px 8px;
+    padding: 4px 7px;
     border: 1px solid #EEDEA8;
+    line-height: 1.2;
 }
 
 .info-label {
     background-color: #F9F6EE;
     font-weight: bold;
     color: #7A0C16;
-    width: 20%;
+    width: 18%;
 }
 
 .info-value {
     color: #111827;
 }
 
+.desempeno-table {
+    font-size: 0.72rem;
+    table-layout: fixed;
+}
+
 .desempeno-table th {
     background-color: #52060D;
     color: #ffffff;
-    padding: 7px 5px;
-    font-size: 0.72rem;
+    padding: 5px 2px;
+    font-size: 0.65rem;
     text-transform: uppercase;
     border: 1px solid #380308;
+    line-height: 1.15;
 }
 
 .desempeno-table td {
-    padding: 6px 5px;
+    padding: 5.5px 3px;
     border: 1px solid #e5e7eb;
+    line-height: 1.2;
+    vertical-align: middle;
 }
 
 .desempeno-table tbody tr:nth-child(even) {
     background-color: #FDFBF7;
+}
+
+/* Columnas fijadas para aprovechar al máximo el ancho de la hoja */
+.col-num {
+    width: 18px;
+    font-size: 0.67rem;
+    text-align: center;
+}
+
+.col-materia {
+    width: 110px;
+    font-size: 0.72rem;
+    padding-left: 4px !important;
+}
+
+.col-periodo {
+    width: 24px;
+    font-size: 0.72rem;
+    text-align: center;
+}
+
+.col-def {
+    width: 32px;
+    font-size: 0.73rem;
+    text-align: center;
+}
+
+.col-des {
+    width: 28px;
+    font-size: 0.73rem;
+    text-align: center;
+}
+
+.col-logros {
+    width: auto;
+    font-size: 0.66rem !important;
+    line-height: 1.22 !important;
+    text-align: justify;
+    padding: 3px 5px !important;
+    color: #374151;
+}
+
+.col-estado {
+    width: 56px;
+    text-align: center;
 }
 
 /* Utilidades de texto */
@@ -159,10 +219,12 @@ body {
 
 /* Badges de estado */
 .badge {
-    padding: 2px 6px;
-    border-radius: 4px;
-    font-size: 0.7rem;
+    display: inline-block;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 0.64rem;
     font-weight: bold;
+    line-height: 1.1;
 }
 
 .badge.aprobado {
@@ -178,30 +240,35 @@ body {
 /* Cuadrícula inferior (Asistencia, Observaciones, Escala) */
 .bottom-grid {
     display: flex;
-    gap: 12px;
-    margin-bottom: 25px;
+    gap: 8px;
+    margin-bottom: 22px;
 }
 
 .bottom-box {
     flex: 1;
     border: 1px solid #EEDEA8;
-    border-radius: 6px;
-    padding: 10px;
+    border-radius: 4px;
+    padding: 7px 9px;
     background-color: #FDFBF7;
 }
 
 .box-title {
-    font-size: 0.75rem;
+    font-size: 0.70rem;
     color: #7A0C16;
     border-bottom: 1px solid #C29227;
-    padding-bottom: 4px;
-    margin-bottom: 8px;
+    padding-bottom: 2.5px;
+    margin-bottom: 4px;
     font-weight: bold;
 }
 
+.mini-table {
+    font-size: 0.68rem;
+}
+
 .mini-table td {
-    padding: 4px 0;
+    padding: 2.5px 0;
     border-bottom: 1px dashed #EEDEA8;
+    line-height: 1.2;
 }
 
 .highlight-row {
@@ -209,28 +276,30 @@ body {
 }
 
 .observaciones-texto {
-    font-size: 0.73rem;
-    line-height: 1.45;
+    font-size: 0.68rem;
+    line-height: 1.28;
     color: #374151;
     text-align: justify;
+    min-height: 90px;
 }
 
 .escala-lista {
     list-style: none;
-    font-size: 0.73rem;
+    font-size: 0.68rem;
 }
 
 .escala-lista li {
-    padding: 3px 0;
+    padding: 2.5px 0;
     border-bottom: 1px dashed #EEDEA8;
+    line-height: 1.2;
 }
 
 /* Firmas */
 .firmas-container {
     display: flex;
     justify-content: space-around;
-    margin-top: 35px;
-    margin-bottom: 15px;
+    margin-top: 36px;
+    margin-bottom: 10px;
 }
 
 .firma-box {
@@ -240,36 +309,36 @@ body {
 
 .linea-firma {
     border-bottom: 1px solid #C29227;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
 }
 
 .cargo {
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: bold;
     color: #7A0C16;
 }
 
 .nombre {
-    font-size: 0.7rem;
+    font-size: 0.64rem;
     color: #6b7280;
 }
 
 /* Pie de página */
 .footer {
     display: flex;
-    justify-content: center; /* Centra los elementos horizontalmente */
+    justify-content: center;
     text-align: center;
     border-top: 1px solid #EEDEA8;
-    padding-top: 8px;
-    font-size: 0.68rem;
+    padding-top: 5px;
+    font-size: 0.65rem;
     color: #9ca3af;
 }
 
 /* Adaptación para impresión */
 @media print {
     @page {
-        size: 216mm 330mm;     /* Tamaño oficio (Colombia), vertical */
-        margin: 10mm;          /* Margen seguro para la impresora */
+        size: 216mm 330mm;        /* Tamaño oficio (Colombia), vertical */
+        margin: 5mm 8mm 5mm 8mm;  /* Margen seguro optimizado */
     }
 
     body {
